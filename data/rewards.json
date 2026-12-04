@@ -8,17 +8,17 @@
     "and refuses to until worker/src/config.js names the token and its index."
   ],
   "totalDistributed": 228.74855010299999,
-  "totalDistributedUsd": 1887.1755383497498,
-  "totalFeesCollected": 2104.3706515425,
+  "totalDistributedUsd": 1644.70207524057,
+  "totalFeesCollected": 1833.9909072231,
   "totalFeesTokens": 255.07523049,
   "holders": 189,
   "marketCap": null,
   "liquidity": null,
   "volume24h": null,
-  "updatedAt": "2026-12-04T16:28:32.074Z",
+  "updatedAt": "2026-12-04T23:28:41.166Z",
   "meta": {
     "synced": true,
     "blocksBehind": 0,
-    "kexPriceUsd": 8.25
+    "kexPriceUsd": 7.19
   }
 }
