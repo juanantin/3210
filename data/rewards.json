@@ -7,18 +7,18 @@
     "Nulls here are the launch state, not a fault: the indexer has not run yet,",
     "and refuses to until worker/src/config.js names the token and its index."
   ],
-  "totalDistributed": 234.187597593,
-  "totalDistributedUsd": 2224.7821771334998,
-  "totalFeesCollected": 2490.063010195,
-  "totalFeesTokens": 262.11189581,
-  "holders": 203,
-  "marketCap": 7943,
-  "liquidity": 7216.41,
+  "totalDistributed": null,
+  "totalDistributedUsd": null,
+  "totalFeesCollected": null,
+  "totalFeesTokens": null,
+  "holders": null,
+  "marketCap": null,
+  "liquidity": null,
   "volume24h": 155.65,
-  "updatedAt": "2026-12-29T22:08:03.520Z",
+  "updatedAt": "2026-12-30T02:46:50.055Z",
   "meta": {
-    "synced": true,
-    "blocksBehind": 0,
-    "kexPriceUsd": 9.5
+    "synced": false,
+    "blocksBehind": 83625,
+    "kexPriceUsd": 8.86
   }
 }
